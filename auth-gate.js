@@ -14,6 +14,7 @@
     .then(function (response) {
       if (!response.ok) throw new Error('login_required');
       document.documentElement.classList.remove('gate-locked');
+      window.dispatchEvent(new Event('admira:gate-open'));
       if (style.parentNode) style.parentNode.removeChild(style);
     })
     .catch(function () {
