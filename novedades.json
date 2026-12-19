@@ -274,5 +274,10 @@
     "Stock: botón 📤 Compartir en vídeos (tarjeta y visor) para publicar en YouTube o compartir el enlace.",
     "Las tarjetas «¿Sabías que…?» (tag sabiasque) ya no muestran el 💬 comentario.",
     "Volver atrás: sello v.22.10.2026.r1.10:32."
+  ],
+  "v.19.12.2026.r1.22:48": [
+    "Las páginas arrancan antes: sus estilos ya no dependen de otro dominio.",
+    "El Calendario de emisión abre al momento, aunque clearchannel.tv no responda.",
+    "Concepto: el cursor queda listo en el cuadro de texto al abrir."
   ]
 }
