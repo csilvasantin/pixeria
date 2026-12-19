@@ -1,14 +1,14 @@
 {
-  "version": "v.24.10.2026.r2.14:15",
-  "deployer": "TrinityMBA16",
-  "agent": "TrinityMBA16",
-  "machine": "MacBookAir16plata",
-  "signature": "TrinityMBA16 · MacBookAir16plata",
-  "evidence": "Create video or interactive from multiple catalogue resources; editor #75, catalogue #126, Studio #132.",
-  "author": "TrinityMBA16",
+  "version": "v.19.12.2026.r1.22:48",
+  "deployer": "DeepAgent Neo",
+  "agent": "DeepAgent Neo",
+  "machine": "MacStudio",
+  "signature": "DeepAgent Neo · MacStudio",
+  "evidence": "PR 128: estilos en assets/admira-design/, Calendario sin depender de clearchannel.tv y cursor de Concepto. 51 páginas comparadas en Chrome.",
+  "author": "DeepAgent Neo",
   "dirty": false,
   "rollback": {
-    "git": "00dcd356907a408cb2b57aeda6cf7ba3a918ed58",
-    "version": "v.24.10.2026.r1.13:52"
+    "git": "944b4e380732a8246892dcd23807afb8073038f4",
+    "version": "v.24.10.2026.r2.14:15"
   }
 }
