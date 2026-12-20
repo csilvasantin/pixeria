@@ -20,7 +20,7 @@
       if(q==='on'||q==='off') on = q;              // escape puntual, solo esta carga
     }catch(e){}
     if(on!=='on') return;                          // sitio normal SOLO con ?gate=off explícito
-    var s=document.createElement('script'); s.src='/auth-gate.js?v=19.12.2026.r1.2248';
+    var s=document.createElement('script'); s.src='/auth-gate.js?v=20.12.2026.r1.0926';
     (document.head||document.documentElement).appendChild(s);
     // Si a los 10s el gate sigue bloqueando y no hay sesión, lo más probable es que el
     // origen aún no esté autorizado en Google → mensaje claro en pantalla.
@@ -35,7 +35,7 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="admiranext-version" content="Pixeria v.19.12.2026.r1.22:48">
+  <meta name="admiranext-version" content="Pixeria v.20.12.2026.r1.09:26">
   <link rel="canonical" href="https://www.pixeria.com/stock.html">
   <link rel="alternate" hreflang="es" href="https://www.pixeria.com/stock.html">
   <link rel="alternate" hreflang="en" href="https://www.pixeria.com/en/stock.html">
@@ -46,11 +46,11 @@
   <title>Pixeria Studio · Stock</title>
   <meta name="description" content="Galería pública de assets generados por los motores IA — audio, música, imágenes y video — desplegados a Stock.">
   <!-- Admira · Xperience · design system del grupo (tokens + nav header) -->
-  <link rel="stylesheet" href="/assets/admira-design/tokens.css?v=19.12.2026.r1.2248">
-  <link rel="stylesheet" href="/assets/admira-design/nav.css?v=19.12.2026.r1.2248">
-  <link rel="preload" as="style" href="/assets/admira-design/contact-panel.css?v=19.12.2026.r1.2248" onload="this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/admira-design/contact-panel.css?v=19.12.2026.r1.2248"></noscript>
-  <script defer src="/assets/admira-design/contact-panel.js?v=19.12.2026.r1.2248"></script>
-  <link rel="stylesheet" href="workspace.css?v=19.12.2026.r1.2248">
+  <link rel="stylesheet" href="/assets/admira-design/tokens.css?v=20.12.2026.r1.0926">
+  <link rel="stylesheet" href="/assets/admira-design/nav.css?v=20.12.2026.r1.0926">
+  <link rel="preload" as="style" href="/assets/admira-design/contact-panel.css?v=20.12.2026.r1.0926" onload="this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/assets/admira-design/contact-panel.css?v=20.12.2026.r1.0926"></noscript>
+  <script defer src="/assets/admira-design/contact-panel.js?v=20.12.2026.r1.0926"></script>
+  <link rel="stylesheet" href="workspace.css?v=20.12.2026.r1.0926">
   <style>
     /* Contador de elementos en stock (en el título), con flash al crecer */
     .stock-count{ font-variant-numeric:tabular-nums; display:inline-block; }
@@ -347,14 +347,14 @@
     .cat-result.sum{ color:var(--muted); border-style:dashed; }
     .cat-result a{ color:var(--matrix); }
   </style>
-  <script defer src="/assets/site-nav.js?v=19.12.2026.r1.2248"></script>
-  <script defer src="/assets/descarga-local.js?v=19.12.2026.r1.2248"></script>
-  <script defer src="/assets/youtube-compartir.js?v=19.12.2026.r1.2248"></script>
-  <link rel="stylesheet" href="assets/xpaces/viewer.css?v=19.12.2026.r1.2248">
+  <script defer src="/assets/site-nav.js?v=20.12.2026.r1.0926"></script>
+  <script defer src="/assets/descarga-local.js?v=20.12.2026.r1.0926"></script>
+  <script defer src="/assets/youtube-compartir.js?v=20.12.2026.r1.0926"></script>
+  <link rel="stylesheet" href="assets/xpaces/viewer.css?v=20.12.2026.r1.0926">
 <link rel="stylesheet" href="/assets/furniture/editor.css">
-  <link rel="stylesheet" href="/assets/cuadratura.css?v=19.12.2026.r1.2248">
-<link rel="stylesheet" href="/assets/stock-capsule-editor.css?v=19.12.2026.r1.2248">
-<link rel="stylesheet" href="/assets/stock-detail-shell.css?v=19.12.2026.r1.2248">
+  <link rel="stylesheet" href="/assets/cuadratura.css?v=20.12.2026.r1.0926">
+<link rel="stylesheet" href="/assets/stock-capsule-editor.css?v=20.12.2026.r1.0926">
+<link rel="stylesheet" href="/assets/stock-detail-shell.css?v=20.12.2026.r1.0926">
 </head>
 <body data-page="stock">
   <!-- Cuadratura: los paneles entran cerrados en cada carga (sin parpadeo) y se superponen al contenido -->
@@ -758,11 +758,11 @@
     </form>
   </dialog>
 
-  <script defer src="/matrix-rain.js?v=19.12.2026.r1.2248"></script>
-  <script src="app.js?v=19.12.2026.r1.2248"></script>
-  <script src="assets/stock-search.js?v=19.12.2026.r1.2248"></script>
-  <script src="/assets/stock-destinations.js?v=19.12.2026.r1.2248"></script>
-  <script src="/assets/stock-playlist-data.js?v=19.12.2026.r1.2248"></script>
+  <script defer src="/matrix-rain.js?v=20.12.2026.r1.0926"></script>
+  <script src="app.js?v=20.12.2026.r1.0926"></script>
+  <script src="assets/stock-search.js?v=20.12.2026.r1.0926"></script>
+  <script src="/assets/stock-destinations.js?v=20.12.2026.r1.0926"></script>
+  <script src="/assets/stock-playlist-data.js?v=20.12.2026.r1.0926"></script>
   <script type="module">
   import {isXpace, blendFor, xpacePoster} from "./assets/xpaces/catalog.mjs";
   import {isFurniture3D} from "./assets/furniture/catalog.mjs";
@@ -3482,7 +3482,7 @@
       .catch(()=>{});
   })();
   </script>
-  <script defer src="/assets/cuadratura.js?v=19.12.2026.r1.2248"></script>
+  <script defer src="/assets/cuadratura.js?v=20.12.2026.r1.0926"></script>
   <script src="/assets/admira-version-watch.js" defer></script>
 </body>
 </html>
