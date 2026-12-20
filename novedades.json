@@ -279,5 +279,9 @@
     "Las páginas arrancan antes: sus estilos ya no dependen de otro dominio.",
     "El Calendario de emisión abre al momento, aunque clearchannel.tv no responda.",
     "Concepto: el cursor queda listo en el cuadro de texto al abrir."
+  ],
+  "v.20.12.2026.r1.09:26": [
+    "Calendario de emisión: la lista pasa de 271 a 5.853 puntos, en 27 circuitos.",
+    "Cada punto lleva su localidad, y los nombres repetidos llevan la calle."
   ]
 }
